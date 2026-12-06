@@ -1,0 +1,1 @@
+# AgroMind---Intelligent-Irrigation-Soil-Monitoring-System
