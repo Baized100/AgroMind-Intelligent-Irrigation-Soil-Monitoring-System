@@ -1,0 +1,83 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- 1. Shongjog: QR scan kore device er WiFi te jukto howa -->
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:visibility="gone">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="24dp">
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="PlantCare"
+            android:textColor="@color/blue"
+            android:textSize="20sp"
+            android:textStyle="bold" />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="16dp"
+            android:text="ডিভাইসের সাথে যুক্ত হোন"
+            android:textColor="@color/navy"
+            android:textSize="28sp"
+            android:textStyle="bold" />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="6dp"
+            android:lineSpacingExtra="4dp"
+            android:text="ডিভাইসের স্ক্রিনে যে QR কোড দেখাচ্ছে, সেটি নিচের ঘরের ভেতরে ধরুন।"
+            android:textColor="@color/muted"
+            android:textSize="15sp" />
+
+        <FrameLayout
+            android:id="@+id/cameraBox"
+            android:layout_width="match_parent"
+            android:layout_height="320dp"
+            android:layout_marginTop="18dp"
+            android:background="@drawable/bg_r24"
+            android:backgroundTint="@color/navy">
+
+            <com.journeyapps.barcodescanner.BarcodeView
+                android:id="@+id/barcodeView"
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:visibility="gone" />
+
+            <Button
+                android:id="@+id/btnCamera"
+                style="@style/BigButton"
+                android:layout_width="wrap_content"
+                android:layout_height="52dp"
+                android:layout_gravity="center"
+                android:paddingHorizontal="24dp"
+                android:text="ক্যামেরা চালু করুন" />
+        </FrameLayout>
+
+        <TextView
+            android:id="@+id/txtConnectMessage"
+            style="@style/Notice" />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="18dp"
+            android:lineSpacingExtra="10dp"
+            android:text="১.  ডিভাইস চালু করুন\n২.  QR কোড স্ক্যান করুন\n৩.  অ্যাপ নিজে থেকেই ডিভাইসের WiFi-তে যুক্ত হবে"
+            android:textColor="@color/navy"
+            android:textSize="15sp" />
+
+        <Button
+            android:id="@+id/btnManual"
+            style="@style/OutlineButton"
+            android:layout_marginTop="20dp"
+            android:text="QR কাজ না করলে হাতে লিখে যুক্ত হোন" />
+    </LinearLayout>
+</ScrollView>

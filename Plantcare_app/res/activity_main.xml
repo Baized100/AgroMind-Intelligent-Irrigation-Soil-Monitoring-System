@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- charta screen ek jaygay; MainActivity ekbare ektai dekhay -->
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/app_background"
+    android:fitsSystemWindows="true">
+
+    <include android:id="@+id/screenConnect" layout="@layout/screen_connect" />
+    <include android:id="@+id/screenHome" layout="@layout/screen_home" />
+    <include android:id="@+id/screenSettings" layout="@layout/screen_settings" />
+    <include android:id="@+id/screenWifi" layout="@layout/screen_wifi" />
+
+</FrameLayout>
